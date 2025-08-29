@@ -1,2 +1,3 @@
 # hello---world
-read me file editing
+I am mohan krishna , i am learning data science
+
